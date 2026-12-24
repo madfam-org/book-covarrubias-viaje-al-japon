@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "el-dia-perdido",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/330",
+  "minHeightPx": 480,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "lon": {
+      "type": "number",
+      "min": 122,
+      "max": 220,
+      "default": 180,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "a-los-ciento-ochenta",
+      "label": {
+        "en": "On the 180th degree: midnight on board.",
+        "es-MX": "En el grado 180: medianoche a bordo."
+      },
+      "params": {
+        "lon": 180
+      },
+      "file": "plates/a-los-ciento-ochenta.svg",
+      "format": "svg"
+    },
+    {
+      "id": "san-francisco",
+      "label": {
+        "en": "Leaving San Francisco.",
+        "es-MX": "Al salir de San Francisco."
+      },
+      "params": {
+        "lon": 122
+      },
+      "file": "plates/san-francisco.svg",
+      "format": "svg"
+    },
+    {
+      "id": "yokohama",
+      "label": {
+        "en": "At Yokohama.",
+        "es-MX": "En Yokohama."
+      },
+      "params": {
+        "lon": 220
+      },
+      "file": "plates/yokohama.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The Earth seen from above the North Pole, with noon at Greenwich. A ship that sails west sees the Sun cross its meridian later every day: at five degrees a day, twenty minutes. By 180 degrees the delay is twelve hours, and the ship is at midnight, at the end of a date that at Greenwich is half spent. From there on the towns of Asia are ahead, not behind, and the captain leaves out one date. On the Vasco de Gama there was no 31 October 1874.",
+      "es-MX": "La Tierra vista desde encima del polo norte, con el mediodía en Greenwich. Un barco que va al oeste ve pasar el Sol por su meridiano más tarde cada día: con cinco grados diarios, veinte minutos. A los 180 grados el atraso es de doce horas, y en el barco es medianoche. De ahí en adelante las ciudades de Asia van adelantadas y no atrasadas, y el capitán quita una fecha. En el Vasco de Gama no hubo 31 de octubre de 1874."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

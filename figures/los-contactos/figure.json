@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "los-contactos",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/330",
+  "minHeightPx": 526,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "sec": {
+      "type": "number",
+      "min": -240,
+      "max": 240,
+      "default": 0,
+      "step": 5
+    },
+    "which": {
+      "type": "enum",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "default": "2"
+    }
+  },
+  "plates": [
+    {
+      "id": "primero-exterior",
+      "label": {
+        "en": "First outer contact: Venus touches the Sun.",
+        "es-MX": "Primer contacto exterior: Venus toca el Sol."
+      },
+      "params": {
+        "which": "1"
+      },
+      "file": "plates/primero-exterior.svg",
+      "format": "svg"
+    },
+    {
+      "id": "primero-interior",
+      "label": {
+        "en": "First inner contact: Venus is wholly inside.",
+        "es-MX": "Primer contacto interior: Venus queda toda dentro."
+      },
+      "params": {
+        "which": "2"
+      },
+      "file": "plates/primero-interior.svg",
+      "format": "svg"
+    },
+    {
+      "id": "segundo-interior",
+      "label": {
+        "en": "Second inner contact.",
+        "es-MX": "Segundo contacto interior."
+      },
+      "params": {
+        "which": "3"
+      },
+      "file": "plates/segundo-interior.svg",
+      "format": "svg"
+    },
+    {
+      "id": "segundo-exterior",
+      "label": {
+        "en": "Second outer contact: the end.",
+        "es-MX": "Segundo contacto exterior: el fin."
+      },
+      "params": {
+        "which": "4"
+      },
+      "file": "plates/segundo-exterior.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A piece of the edge of the Sun, much enlarged, and the black disc of Venus at the chosen contact. A slider moves the time from four minutes before to four minutes after: the edges part by less than four hundredths of a second of arc in each second of time. Below, a line of seconds shows when each of the two Mexican observers noted that contact. After allowing for the distance between their camps they differ by 0.6 to 20 seconds.",
+      "es-MX": "Un trozo del borde del Sol, muy aumentado, y el disco negro de Venus en el contacto escogido. Un control mueve la hora desde cuatro minutos antes hasta cuatro después: los bordes se apartan menos de cuatro centésimos de segundo de arco en cada segundo de reloj. Abajo, una línea de segundos muestra cuándo anotó ese contacto cada uno de los dos observadores mexicanos. Descontada la distancia entre sus campos, difieren de 0.6 a 20 segundos."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

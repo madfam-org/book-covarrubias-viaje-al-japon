@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "senales-de-telegrafo",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/300",
+  "minHeightPx": 446,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "lag": {
+      "type": "number",
+      "min": 0,
+      "max": 2,
+      "default": 0.5,
+      "step": 0.1
+    }
+  },
+  "plates": [
+    {
+      "id": "medio-segundo",
+      "label": {
+        "en": "A delay of half a second.",
+        "es-MX": "Un retraso de medio segundo."
+      },
+      "params": {
+        "lag": 0.5
+      },
+      "file": "plates/medio-segundo.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sin-retraso",
+      "label": {
+        "en": "No delay.",
+        "es-MX": "Sin retraso."
+      },
+      "params": {
+        "lag": 0
+      },
+      "file": "plates/sin-retraso.svg",
+      "format": "svg"
+    },
+    {
+      "id": "dos-segundos",
+      "label": {
+        "en": "A delay of two seconds: the mean stays.",
+        "es-MX": "Un retraso de dos segundos: el promedio no cambia."
+      },
+      "params": {
+        "lag": 2
+      },
+      "file": "plates/dos-segundos.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Two clocks, each showing the time of its own place, joined by a wire. A signal sent from Yokohama is written down at Nagasaki a little late, so the clocks seem to differ by too little; a signal the other way makes them seem to differ by too much. The mean of the two is free from the delay. He and Tisserand found 38 minutes 59.35 seconds one way and 59.29 the other: 9 degrees 44 minutes 49.8 seconds of longitude.",
+      "es-MX": "Dos relojes, cada uno con la hora de su lugar, unidos por un alambre. La señal enviada de Yokohama se apunta en Nagasaki con un poco de retraso, y los relojes parecen diferir de menos; la señal contraria los hace parecer diferir de más. El promedio de las dos queda libre del retraso. Él y Tisserand hallaron 38 minutos 59.35 segundos a la ida y 59.29 a la vuelta: 9 grados 44 minutos 49.8 segundos de longitud."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "tres-pendientes",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/262",
+  "minHeightPx": 450,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "big": {
+      "type": "number",
+      "min": 1,
+      "max": 10,
+      "default": 5,
+      "step": 1
+    },
+    "road": {
+      "type": "enum",
+      "values": [
+        "metlac",
+        "mesa",
+        "omaha"
+      ],
+      "default": "metlac"
+    }
+  },
+  "plates": [
+    {
+      "id": "metlac",
+      "label": {
+        "en": "The steepest part of the Mexican railway.",
+        "es-MX": "La parte más empinada del ferrocarril mexicano."
+      },
+      "params": {
+        "road": "metlac"
+      },
+      "file": "plates/metlac.svg",
+      "format": "svg"
+    },
+    {
+      "id": "las-llanuras",
+      "label": {
+        "en": "The plains west of Omaha.",
+        "es-MX": "Las llanuras al oeste de Omaha."
+      },
+      "params": {
+        "road": "omaha"
+      },
+      "file": "plates/las-llanuras.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sin-aumento",
+      "label": {
+        "en": "The first, drawn as it is.",
+        "es-MX": "La primera, dibujada como es."
+      },
+      "params": {
+        "road": "metlac",
+        "big": 1
+      },
+      "file": "plates/sin-aumento.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A kilometre of road as a slope, with a train. By the numbers that he gives, the Mexican railway climbs 1,436 metres in the 56 kilometres between Metlac and Boca del Monte: 26 metres in each kilometre. The whole line from Veracruz to the table-land climbs some 9 metres in each, and the American line across the plains, from Omaha to Cheyenne, not two. The height is drawn some times too great, as the slider says; at one, the slope is as it is.",
+      "es-MX": "Un kilómetro de camino como una pendiente, con un tren. Según los números que da, el ferrocarril mexicano sube 1436 metros en los 56 kilómetros que hay entre Metlac y Boca del Monte: 26 metros en cada kilómetro. Toda la línea, de Veracruz a la mesa central, sube unos 9 metros por kilómetro, y la americana, en las llanuras de Omaha a Cheyenne, no llega a dos. La altura se dibuja aumentada tantas veces como dice el control; en uno, la pendiente queda como es."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

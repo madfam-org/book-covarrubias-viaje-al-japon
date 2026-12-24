@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cada-ocho-anos",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/336",
+  "minHeightPx": 487,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "k": {
+      "type": "number",
+      "min": 0,
+      "max": 3,
+      "default": 1,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "de-1874",
+      "label": {
+        "en": "December of 1874: Venus crosses in the north.",
+        "es-MX": "Diciembre de 1874: Venus cruza por el norte."
+      },
+      "params": {
+        "k": 1
+      },
+      "file": "plates/de-1874.svg",
+      "format": "svg"
+    },
+    {
+      "id": "de-1882",
+      "label": {
+        "en": "December of 1882: Venus crosses in the south.",
+        "es-MX": "Diciembre de 1882: Venus cruza por el sur."
+      },
+      "params": {
+        "k": 2
+      },
+      "file": "plates/de-1882.svg",
+      "format": "svg"
+    },
+    {
+      "id": "de-1890",
+      "label": {
+        "en": "December of 1890: Venus passes outside the Sun.",
+        "es-MX": "Diciembre de 1890: Venus pasa fuera del Sol."
+      },
+      "params": {
+        "k": 3
+      },
+      "file": "plates/de-1890.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The way of Venus past the Sun in December of 1866, 1874, 1882 and 1890. After eight years the Earth and Venus meet again at nearly the same place, but Venus passes some 24 minutes of arc farther south. The Sun is 32 minutes wide, so two of these ways cross it and never three. Below, on a line of years from 1750 to 2140, the transits stand in pairs: 1761 and 1769, 1874 and 1882, 2004 and 2012, 2117 and 2125.",
+      "es-MX": "El camino de Venus junto al Sol en diciembre de 1866, 1874, 1882 y 1890. A los ocho años la Tierra y Venus se encuentran otra vez casi en el mismo lugar, pero Venus pasa unos 24 minutos de arco más al sur. El Sol mide 32 minutos de ancho: dos de esos caminos lo cruzan, nunca tres. Abajo, en una línea de años de 1750 a 2140, los tránsitos van por pares: 1761 y 1769, 1874 y 1882, 2004 y 2012, 2117 y 2125."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

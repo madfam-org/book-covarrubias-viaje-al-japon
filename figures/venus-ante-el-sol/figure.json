@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "venus-ante-el-sol",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/344",
+  "minHeightPx": 542,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "min": {
+      "type": "number",
+      "min": -60,
+      "max": 230,
+      "default": 60,
+      "step": 1
+    },
+    "up": {
+      "type": "enum",
+      "values": [
+        "north",
+        "zenith"
+      ],
+      "default": "north"
+    }
+  },
+  "plates": [
+    {
+      "id": "mitad-del-paso",
+      "label": {
+        "en": "The middle of the transit.",
+        "es-MX": "La mitad del paso."
+      },
+      "params": {
+        "min": 86
+      },
+      "file": "plates/mitad-del-paso.svg",
+      "format": "svg"
+    },
+    {
+      "id": "entrada",
+      "label": {
+        "en": "Venus entering, at 11:16 in the morning.",
+        "es-MX": "Venus entra, a las 11:16 de la mañana."
+      },
+      "params": {
+        "min": -44
+      },
+      "file": "plates/entrada.svg",
+      "format": "svg"
+    },
+    {
+      "id": "salida",
+      "label": {
+        "en": "Venus leaving, at 3:35 in the afternoon.",
+        "es-MX": "Venus sale, a las 3:35 de la tarde."
+      },
+      "params": {
+        "min": 215
+      },
+      "file": "plates/salida.svg",
+      "format": "svg"
+    },
+    {
+      "id": "como-se-ve",
+      "label": {
+        "en": "The same moment with the zenith upwards, as the eye sees it.",
+        "es-MX": "El mismo momento con lo alto del cielo arriba, como lo ve el ojo."
+      },
+      "params": {
+        "min": 86,
+        "up": "zenith"
+      },
+      "file": "plates/como-se-ve.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "The disc of the Sun with the straight way of Venus across its northern part, from left to right. Venus is a black point thirty times narrower than the Sun. It touches the edge at 11:04 in the morning, is wholly inside at 11:29, comes nearest to the centre at about 1:26, touches the edge again at 3:21 and is gone at 3:48. With the zenith upwards instead of north, the whole picture turns as the hours pass.",
+      "es-MX": "El disco del Sol y el camino recto de Venus por su parte norte, de izquierda a derecha. Venus es un punto negro treinta veces más angosto que el Sol. Toca el borde a las 11:04 de la mañana, queda toda dentro a las 11:29, pasa más cerca del centro hacia la 1:26 de la tarde, vuelve a tocar el borde a las 3:21 y se va a las 3:48. Si arriba queda lo alto del cielo y no el norte, todo el dibujo gira con las horas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

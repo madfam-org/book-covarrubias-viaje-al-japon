@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "donde-se-vio",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/306",
+  "minHeightPx": 453,
+  "maxPayloadKb": 144,
+  "parameters": {
+    "town": {
+      "type": "enum",
+      "values": [
+        "yokohama",
+        "mexico",
+        "cairo",
+        "sidney",
+        "honolulu",
+        "londres",
+        "kerguelen"
+      ],
+      "default": "yokohama"
+    }
+  },
+  "plates": [
+    {
+      "id": "desde-yokohama",
+      "label": {
+        "en": "Yokohama: the whole transit.",
+        "es-MX": "Yokohama: todo el paso."
+      },
+      "params": {
+        "town": "yokohama"
+      },
+      "file": "plates/desde-yokohama.svg",
+      "format": "svg"
+    },
+    {
+      "id": "desde-mexico",
+      "label": {
+        "en": "Mexico: night.",
+        "es-MX": "México: de noche."
+      },
+      "params": {
+        "town": "mexico"
+      },
+      "file": "plates/desde-mexico.svg",
+      "format": "svg"
+    },
+    {
+      "id": "desde-el-cairo",
+      "label": {
+        "en": "Cairo: only the end.",
+        "es-MX": "El Cairo: sólo el fin."
+      },
+      "params": {
+        "town": "cairo"
+      },
+      "file": "plates/desde-el-cairo.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map of the whole Earth with day and night at the beginning of the transit of 1874 and at its end. Below each line it is day. Where both are day, in the east of Asia, Australia and the southern Indian Ocean, the whole transit could be seen; under one only, its beginning or its end. In Mexico it was night: whoever wished to see it had to go to the other side of the world. The lines are worked out from the hours noted at Yokohama.",
+      "es-MX": "Un mapa de toda la Tierra, con el día y la noche al empezar el paso de 1874 y al terminar. Debajo de cada raya es de día. Donde es de día en las dos, en el oriente de Asia, Australia y el sur del océano Índico, se pudo ver todo el paso; donde lo es en una sola, el principio o el fin. En México era de noche: quien quisiera verlo tenía que ir al otro lado del mundo. Las rayas se calculan con las horas apuntadas en Yokohama."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

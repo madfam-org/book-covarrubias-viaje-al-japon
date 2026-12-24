@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "longitud-por-la-luna",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/316",
+  "minHeightPx": 464,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "what": {
+      "type": "enum",
+      "values": [
+        "raw",
+        "done",
+        "zen"
+      ],
+      "default": "done"
+    }
+  },
+  "plates": [
+    {
+      "id": "corregidas",
+      "label": {
+        "en": "The fourteen passages, corrected.",
+        "es-MX": "Las catorce culminaciones, corregidas."
+      },
+      "params": {
+        "what": "done"
+      },
+      "file": "plates/corregidas.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sin-corregir",
+      "label": {
+        "en": "The same, with the printed tables of the Moon.",
+        "es-MX": "Las mismas, con las tablas impresas de la Luna."
+      },
+      "params": {
+        "what": "raw"
+      },
+      "file": "plates/sin-corregir.svg",
+      "format": "svg"
+    },
+    {
+      "id": "zenitales",
+      "label": {
+        "en": "The ten zenith distances.",
+        "es-MX": "Las diez distancias zenitales."
+      },
+      "params": {
+        "what": "zen"
+      },
+      "file": "plates/zenitales.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Points for each night on which he timed the Moon crossing the meridian, upwards the longitude east of Greenwich in seconds of time after 9 hours 18 minutes. As the printed tables of the Moon gave them they are some fifteen seconds too great. The Moon moves slowly among the stars, so half a second of error in her place becomes fifteen in the longitude. Corrected with observations made at Greenwich, they gather about 33 seconds. Ten zenith distances of the Moon scatter far more.",
+      "es-MX": "Un punto por cada noche en que tomó la hora del paso de la Luna por el meridiano; hacia arriba, la longitud al este de Greenwich en segundos de tiempo después de 9 horas 18 minutos. Con las tablas impresas de la Luna salen unos quince segundos de más. La Luna avanza despacio entre las estrellas, y medio segundo de error en su lugar se vuelve quince en la longitud. Corregidas con observaciones de Greenwich, se juntan alrededor de 33 segundos. Diez distancias zenitales de la Luna quedan mucho más esparcidas."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

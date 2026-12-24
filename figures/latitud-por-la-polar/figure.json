@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "latitud-por-la-polar",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/330",
+  "minHeightPx": 526,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "hour": {
+      "type": "number",
+      "min": 0,
+      "max": 24,
+      "default": 3,
+      "step": 0.5
+    },
+    "lat": {
+      "type": "number",
+      "min": 15,
+      "max": 60,
+      "default": 35.5,
+      "step": 0.5
+    }
+  },
+  "plates": [
+    {
+      "id": "paso-superior",
+      "label": {
+        "en": "The upper passage.",
+        "es-MX": "El paso superior."
+      },
+      "params": {
+        "hour": 0
+      },
+      "file": "plates/paso-superior.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-las-tres-horas",
+      "label": {
+        "en": "Three hours later.",
+        "es-MX": "Tres horas después."
+      },
+      "params": {
+        "hour": 3
+      },
+      "file": "plates/a-las-tres-horas.svg",
+      "format": "svg"
+    },
+    {
+      "id": "paso-inferior",
+      "label": {
+        "en": "The lower passage.",
+        "es-MX": "El paso inferior."
+      },
+      "params": {
+        "hour": 12
+      },
+      "file": "plates/paso-inferior.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "An observer, the horizon to the north, and the pole of the sky at a height equal to the latitude. The pole star goes round the pole once a day at 1 degree 21 minutes from it. When it passes above, its height is greater than the latitude by that much; when it passes below, less. At any other hour the known angle gives the correction. Most of his observations were made near those two passages, when an error in the hour matters least.",
+      "es-MX": "Un observador, el horizonte del norte, y el polo del cielo a una altura igual a la latitud. La estrella polar da una vuelta diaria alrededor del polo, a 1 grado 21 minutos de él. Cuando pasa por arriba, su altura es mayor que la latitud en esa cantidad; cuando pasa por abajo, menor. A cualquier otra hora, el ángulo conocido da la corrección. Él hizo la mayor parte de sus observaciones cerca de esos dos pasos, cuando menos importa un error en la hora."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

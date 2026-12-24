@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "el-error-de-la-hora",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/270",
+  "minHeightPx": 413,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "sec": {
+      "type": "number",
+      "min": 0,
+      "max": 30,
+      "default": 11,
+      "step": 0.5
+    }
+  },
+  "plates": [
+    {
+      "id": "once-segundos",
+      "label": {
+        "en": "Eleven seconds, the mean difference of the two observers.",
+        "es-MX": "Once segundos, la diferencia media de los dos observadores."
+      },
+      "params": {
+        "sec": 11
+      },
+      "file": "plates/once-segundos.svg",
+      "format": "svg"
+    },
+    {
+      "id": "lo-que-hacia-falta",
+      "label": {
+        "en": "What was needed for the hundredth of a second.",
+        "es-MX": "Lo que hacía falta para el centésimo de segundo."
+      },
+      "params": {
+        "sec": 1.5
+      },
+      "file": "plates/lo-que-hacia-falta.svg",
+      "format": "svg"
+    },
+    {
+      "id": "trece-segundos",
+      "label": {
+        "en": "Thirteen seconds, his estimate for half a second of arc.",
+        "es-MX": "Trece segundos, lo que él calcula para medio segundo de arco."
+      },
+      "params": {
+        "sec": 13
+      },
+      "file": "plates/trece-segundos.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A straight line: across, the error in the difference of the two durations, in seconds of time; upwards, the error that it leaves in the parallax. With a difference of 1,500 seconds and a parallax of nine, he finds that they stand as 167 to one. To have the parallax to a hundredth of a second of arc, the times must be good to 1.67 seconds. He and Jimenez differed by eleven seconds on the average.",
+      "es-MX": "Una recta: a lo ancho, el error en la diferencia de las dos duraciones, en segundos de reloj; a lo alto, el error que deja en la paralaje. Con una diferencia de 1500 segundos y una paralaje de nueve, él halla que están como 167 a uno. Para tener la paralaje hasta el centésimo de segundo de arco, las horas han de ser buenas hasta 1.67 segundos. Él y Jiménez difirieron en unos once, en promedio."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

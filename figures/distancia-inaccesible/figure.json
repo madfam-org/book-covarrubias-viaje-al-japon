@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "distancia-inaccesible",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/330",
+  "minHeightPx": 526,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "base": {
+      "type": "number",
+      "min": 10,
+      "max": 180,
+      "default": 100,
+      "step": 5
+    },
+    "err": {
+      "type": "number",
+      "min": -2,
+      "max": 2,
+      "default": 1,
+      "step": 0.25
+    }
+  },
+  "plates": [
+    {
+      "id": "base-larga",
+      "label": {
+        "en": "A base of 100 metres and an error of one degree.",
+        "es-MX": "Una base de 100 metros y un error de un grado."
+      },
+      "params": {
+        "base": 100,
+        "err": 1
+      },
+      "file": "plates/base-larga.svg",
+      "format": "svg"
+    },
+    {
+      "id": "base-corta",
+      "label": {
+        "en": "A base of 25 metres and the same error.",
+        "es-MX": "Una base de 25 metros y el mismo error."
+      },
+      "params": {
+        "base": 25,
+        "err": 1
+      },
+      "file": "plates/base-corta.svg",
+      "format": "svg"
+    },
+    {
+      "id": "sin-error",
+      "label": {
+        "en": "The angles without error.",
+        "es-MX": "Los ángulos sin error."
+      },
+      "params": {
+        "base": 100,
+        "err": 0
+      },
+      "file": "plates/sin-error.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A base measured along the arcade of the Mercaderes, and the two lines of sight from its ends to the flagstaff, two hundred metres away. If both angles are taken a little too large, the sights meet too far; if too small, too near. With a base of a hundred metres an error of one degree gives 215 metres instead of 200. With a base of twenty it gives 305, and with a shorter one the sights no longer meet.",
+      "es-MX": "Una base medida en el portal de los Mercaderes y las dos visuales que van de sus extremos al asta-bandera, a doscientos metros. Si los dos ángulos se toman algo mayores, las visuales se cortan más lejos; si menores, más cerca. Con una base de cien metros, un grado de error da 215 metros en lugar de 200. Con una de veinte da 305, y con una más corta las visuales ya no se cortan."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

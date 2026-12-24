@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "cuatro-maneras",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/306",
+  "minHeightPx": 453,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "both": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "plates": [
+    {
+      "id": "sus-cuatro",
+      "label": {
+        "en": "His four methods.",
+        "es-MX": "Sus cuatro métodos."
+      },
+      "params": {
+        "both": false
+      },
+      "file": "plates/sus-cuatro.svg",
+      "format": "svg"
+    },
+    {
+      "id": "con-jimenez",
+      "label": {
+        "en": "With the observations of the other camp.",
+        "es-MX": "Con las observaciones del otro campo."
+      },
+      "params": {
+        "both": true
+      },
+      "file": "plates/con-jimenez.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Four results for the same latitude, on a scale of seconds of arc: the pole star away from the meridian, at its upper passage, at its lower passage, and the star Xi of Perseus by the method that he had devised on the voyage. A larger circle has more weight. They lie within two seconds, some sixty metres on the ground. By their weights the mean is 35 degrees 26 minutes 54.2 seconds; with the observations of Jimenez, 55.0.",
+      "es-MX": "Cuatro resultados de la misma latitud, en una escala de segundos de arco: la estrella polar fuera del meridiano, en su paso superior, en su paso inferior, y la estrella ξ de Perseo por el método que él ideó. El círculo mayor tiene más peso. Caben en dos segundos, unos sesenta metros en el terreno. Según sus pesos, el promedio es 35 grados 26 minutos 54.2 segundos; con las observaciones de Jiménez, 55.0."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

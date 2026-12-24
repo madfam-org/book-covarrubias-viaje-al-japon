@@ -1,0 +1,98 @@
+{
+ "venus-ante-el-sol": [
+  "mitad-del-paso",
+  "entrada",
+  "salida",
+  "como-se-ve"
+ ],
+ "los-contactos": [
+  "primero-exterior",
+  "primero-interior",
+  "segundo-interior",
+  "segundo-exterior"
+ ],
+ "el-ligamento": [
+  "ligamento",
+  "a-punto-de-romperse",
+  "roto"
+ ],
+ "distancia-inaccesible": [
+  "base-larga",
+  "base-corta",
+  "sin-error"
+ ],
+ "paralaje-del-sol": [
+  "ocho-seis",
+  "de-hoy",
+  "mayor"
+ ],
+ "dos-cuerdas": [
+  "dos-cuerdas",
+  "a-escala",
+  "muy-lejos"
+ ],
+ "el-error-de-la-hora": [
+  "once-segundos",
+  "lo-que-hacia-falta",
+  "trece-segundos"
+ ],
+ "cada-ocho-anos": [
+  "de-1874",
+  "de-1882",
+  "de-1890"
+ ],
+ "los-dos-campos": [
+  "al-bluff",
+  "a-la-legacion",
+  "a-la-torre"
+ ],
+ "latitud-por-la-polar": [
+  "paso-superior",
+  "a-las-tres-horas",
+  "paso-inferior"
+ ],
+ "cuatro-maneras": [
+  "sus-cuatro",
+  "con-jimenez"
+ ],
+ "longitud-por-la-luna": [
+  "corregidas",
+  "sin-corregir",
+  "zenitales"
+ ],
+ "senales-de-telegrafo": [
+  "medio-segundo",
+  "sin-retraso",
+  "dos-segundos"
+ ],
+ "el-altazimut": [
+  "a-una-estrella",
+  "a-la-polar",
+  "al-zenit"
+ ],
+ "el-sol-en-un-carton": [
+  "doce-centimetros",
+  "mas-cerca",
+  "otro-ocular"
+ ],
+ "mapa-del-viaje": [
+  "todo-el-camino",
+  "en-el-ferrocarril",
+  "en-el-pacifico"
+ ],
+ "el-dia-perdido": [
+  "a-los-ciento-ochenta",
+  "san-francisco",
+  "yokohama"
+ ],
+ "tres-pendientes": [
+  "metlac",
+  "las-llanuras",
+  "sin-aumento"
+ ],
+ "donde-se-vio": [
+  "desde-yokohama",
+  "desde-mexico",
+  "desde-el-cairo"
+ ]
+}

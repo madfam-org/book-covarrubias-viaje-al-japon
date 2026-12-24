@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "el-altazimut",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/340",
+  "minHeightPx": 537,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "az": {
+      "type": "number",
+      "min": 0,
+      "max": 360,
+      "default": 60,
+      "step": 5
+    },
+    "alt": {
+      "type": "number",
+      "min": 0,
+      "max": 90,
+      "default": 35,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "a-una-estrella",
+      "label": {
+        "en": "Pointed to a star.",
+        "es-MX": "Apuntado a una estrella."
+      },
+      "params": {},
+      "file": "plates/a-una-estrella.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-la-polar",
+      "label": {
+        "en": "Pointed to the pole star at Yokohama.",
+        "es-MX": "Apuntado a la Polar en Yokohama."
+      },
+      "params": {
+        "az": 0,
+        "alt": 35
+      },
+      "file": "plates/a-la-polar.svg",
+      "format": "svg"
+    },
+    {
+      "id": "al-zenit",
+      "label": {
+        "en": "Nearly to the zenith.",
+        "es-MX": "Casi al zenit."
+      },
+      "params": {
+        "az": 120,
+        "alt": 88
+      },
+      "file": "plates/al-zenit.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A telescope on a pillar. It turns about an upright axis, and the level circle tells in what direction it looks; it tilts about a level axis, and the upright circle tells how high. The parts are drawn to the sizes that he gives: a telescope of 0.75 metres and circles of 0.46. With it he took the time, the latitude and most of the longitudes, because it can look at any part of the sky.",
+      "es-MX": "Un telescopio sobre un poste. Gira alrededor de un eje vertical, y el círculo horizontal dice hacia dónde mira; se inclina sobre un eje horizontal, y el círculo vertical dice a qué altura. Las partes se dibujan con las medidas que él da: un telescopio de 0.75 metros y círculos de 0.46. Con él tomó la hora, la latitud y casi todas las longitudes, porque puede mirar a cualquier parte del cielo."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

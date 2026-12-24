@@ -1,0 +1,30 @@
+[
+  {
+    "id": "covarrubias-1876",
+    "type": "book",
+    "title": "Viaje de la Comisión Astronómica Mexicana al Japón para observar el tránsito del planeta Venus por el disco del Sol el 8 de diciembre de 1874",
+    "author": [
+      {
+        "family": "Díaz Covarrubias",
+        "given": "Francisco"
+      }
+    ],
+    "publisher": "C. Ramiro y Ponce de León",
+    "publisher-place": "México",
+    "issued": {
+      "date-parts": [
+        [
+          1876
+        ]
+      ]
+    },
+    "URL": "https://archive.org/details/viajedelacomisi00covagoog"
+  },
+  {
+    "id": "natural-earth",
+    "type": "dataset",
+    "title": "Natural Earth, 1:50 000 000, land",
+    "note": "Dominio público",
+    "URL": "https://www.naturalearthdata.com/"
+  }
+]

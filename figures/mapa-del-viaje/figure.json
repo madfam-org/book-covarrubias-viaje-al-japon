@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "mapa-del-viaje",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/290",
+  "minHeightPx": 435,
+  "maxPayloadKb": 112,
+  "parameters": {
+    "day": {
+      "type": "number",
+      "min": 0,
+      "max": 51,
+      "default": 51,
+      "step": 0.5
+    }
+  },
+  "plates": [
+    {
+      "id": "todo-el-camino",
+      "label": {
+        "en": "The whole way.",
+        "es-MX": "Todo el camino."
+      },
+      "params": {
+        "day": 51
+      },
+      "file": "plates/todo-el-camino.svg",
+      "format": "svg"
+    },
+    {
+      "id": "en-el-ferrocarril",
+      "label": {
+        "en": "Across the United States by railway.",
+        "es-MX": "Por los Estados Unidos, en ferrocarril."
+      },
+      "params": {
+        "day": 23
+      },
+      "file": "plates/en-el-ferrocarril.svg",
+      "format": "svg"
+    },
+    {
+      "id": "en-el-pacifico",
+      "label": {
+        "en": "In the middle of the Pacific, on the night of the 180th degree.",
+        "es-MX": "En medio del Pacífico, la noche del grado 180."
+      },
+      "params": {
+        "day": 42
+      },
+      "file": "plates/en-el-pacifico.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A map of the North Pacific and of North America. The commission left Mexico on 18 September 1874, sailed from Veracruz on the 24th to Havana and Philadelphia, where it was held in quarantine, crossed the United States by railway from New York to San Francisco, waited five days for a ship, and sailed almost due west for twenty days to Yokohama, where it cast anchor on 9 November. The slider moves along the way by days; between two stops the pace is taken as even. The coasts are drawn from Natural Earth.",
+      "es-MX": "Un mapa del Pacífico Norte y de la América del Norte. La comisión salió de México el 18 de septiembre de 1874; se embarcó en Veracruz el 24 para La Habana y Filadelfia, donde la detuvo la cuarentena; cruzó los Estados Unidos en ferrocarril, de New York a San Francisco; esperó allí cinco días, y navegó casi derecho al oeste veinte días, hasta Yokohama, donde ancló el 9 de noviembre. El control avanza por días; entre dos lugares el paso se toma parejo. Las costas son de Natural Earth."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

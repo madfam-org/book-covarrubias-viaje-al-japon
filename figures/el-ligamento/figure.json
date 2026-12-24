@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "el-ligamento",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/296",
+  "minHeightPx": 488,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "sec": {
+      "type": "number",
+      "min": -20,
+      "max": 100,
+      "default": 20,
+      "step": 1
+    },
+    "thin": {
+      "type": "number",
+      "min": 0.5,
+      "max": 3,
+      "default": 2,
+      "step": 0.1
+    }
+  },
+  "plates": [
+    {
+      "id": "ligamento",
+      "label": {
+        "en": "Twenty seconds after the contact: the ligament.",
+        "es-MX": "Veinte segundos después del contacto: el ligamento."
+      },
+      "params": {
+        "sec": 20
+      },
+      "file": "plates/ligamento.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-punto-de-romperse",
+      "label": {
+        "en": "Near the break.",
+        "es-MX": "A punto de romperse."
+      },
+      "params": {
+        "sec": 56
+      },
+      "file": "plates/a-punto-de-romperse.svg",
+      "format": "svg"
+    },
+    {
+      "id": "roto",
+      "label": {
+        "en": "The thread of light is whole.",
+        "es-MX": "El hilo de luz está entero."
+      },
+      "params": {
+        "sec": 80
+      },
+      "file": "plates/roto.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "Venus just inside the edge of the Sun, much enlarged. The thread of light between the two edges grows by three hundredths of a second of arc each second. Where it is thinner than the least thing the eye can tell apart, the figure draws it black: a dark neck joins the planet to the edge, narrows as time passes and breaks. At Nogue-no-yama 61 seconds passed between the contact and the break, as if he could not see a thread thinner than two seconds of arc.",
+      "es-MX": "Venus apenas dentro del borde del Sol, muy aumentada. El hilo de luz entre los dos bordes crece tres centésimos de segundo de arco en cada segundo de reloj. Donde es más delgado que lo menos que el ojo distingue, la figura lo pinta de negro: un cuello oscuro une el planeta con el borde, se angosta con el tiempo y se rompe. En Nogue-no-yama pasaron 61 segundos del contacto a la ruptura, como si no pudiera verse un hilo de menos de dos segundos de arco."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

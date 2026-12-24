@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "paralaje-del-sol",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/292",
+  "minHeightPx": 438,
+  "maxPayloadKb": 64,
+  "parameters": {
+    "par": {
+      "type": "number",
+      "min": 8.5,
+      "max": 9,
+      "default": 8.6,
+      "step": 0.01
+    }
+  },
+  "plates": [
+    {
+      "id": "ocho-seis",
+      "label": {
+        "en": "The parallax accepted from the transits of the 18th century.",
+        "es-MX": "La paralaje aceptada desde los tránsitos del siglo XVIII."
+      },
+      "params": {
+        "par": 8.6
+      },
+      "file": "plates/ocho-seis.svg",
+      "format": "svg"
+    },
+    {
+      "id": "de-hoy",
+      "label": {
+        "en": "The value of today.",
+        "es-MX": "El valor de hoy."
+      },
+      "params": {
+        "par": 8.79
+      },
+      "file": "plates/de-hoy.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mayor",
+      "label": {
+        "en": "The greatest that he quotes.",
+        "es-MX": "La mayor que él cita."
+      },
+      "params": {
+        "par": 8.96
+      },
+      "file": "plates/mayor.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A right-angled triangle from the Earth to the Sun: its short side is the radius of the Earth and the angle at the Sun is the parallax. The smaller the angle, the farther the Sun. At 8.6 seconds of arc the distance is thirty-six and a half million Mexican leagues. A scale marks the values that he quotes, from 8.58 to 8.96, and today’s, 8.794, which gives 149.6 million kilometres.",
+      "es-MX": "Un triángulo rectángulo de la Tierra al Sol: el lado corto es el radio de la Tierra y el ángulo en el Sol es la paralaje. Cuanto menor el ángulo, más lejos el Sol. Con 8.6 segundos de arco la distancia es de treinta y seis millones y medio de leguas mexicanas. Una escala marca los valores que él cita, de 8.58 a 8.96, y el de hoy, 8.794, que da 149.6 millones de kilómetros."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

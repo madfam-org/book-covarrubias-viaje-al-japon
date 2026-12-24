@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "los-dos-campos",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/344",
+  "minHeightPx": 496,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "to": {
+      "type": "enum",
+      "values": [
+        "bluff",
+        "rusia",
+        "torre"
+      ],
+      "default": "bluff"
+    }
+  },
+  "plates": [
+    {
+      "id": "al-bluff",
+      "label": {
+        "en": "From one camp to the other.",
+        "es-MX": "De un campo al otro."
+      },
+      "params": {
+        "to": "bluff"
+      },
+      "file": "plates/al-bluff.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-la-legacion",
+      "label": {
+        "en": "To the legation of Russia, where the transit was seen too.",
+        "es-MX": "A la Legación de Rusia, donde también se vio el tránsito."
+      },
+      "params": {
+        "to": "rusia"
+      },
+      "file": "plates/a-la-legacion.svg",
+      "format": "svg"
+    },
+    {
+      "id": "a-la-torre",
+      "label": {
+        "en": "To the tower of the palace.",
+        "es-MX": "A la torre del Palacio."
+      },
+      "params": {
+        "to": "torre"
+      },
+      "file": "plates/a-la-torre.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A plan with north upwards. From the camp of Nogue-no-yama, at the upper left, lines go to the camp of the Bluff, 2,203 metres to the south-east, to the legation of Russia and to the tower of the palace. Green lines give how far each lies to the south and to the east, in seconds of arc. The plan is drawn from the distances and bearings measured on the ground, and gives back the differences of latitude and longitude of the printed table. No coast or street is drawn.",
+      "es-MX": "Un plano con el norte arriba. Del campo de Nogue-no-yama, arriba a la izquierda, salen líneas al campo del Bluff, a 2203 metros hacia el sureste, a la Legación de Rusia y a la torre del Palacio. Unas líneas verdes dan cuánto queda cada punto al sur y al este, en segundos de arco. El plano se dibuja con las distancias y los azimutes medidos en el terreno, y devuelve las diferencias de latitud y longitud de la tabla impresa. No se dibujan costa ni calles."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}

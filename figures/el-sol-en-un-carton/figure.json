@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "0.1-draft",
+  "id": "el-sol-en-un-carton",
+  "version": "0.1.0",
+  "entry": "index.html",
+  "renderTier": "svg",
+  "usesWasm": false,
+  "aspectRatio": "400/304",
+  "minHeightPx": 497,
+  "maxPayloadKb": 48,
+  "parameters": {
+    "far": {
+      "type": "number",
+      "min": 150,
+      "max": 400,
+      "default": 300,
+      "step": 10
+    },
+    "eye": {
+      "type": "number",
+      "min": 15,
+      "max": 50,
+      "default": 26,
+      "step": 1
+    }
+  },
+  "plates": [
+    {
+      "id": "doce-centimetros",
+      "label": {
+        "en": "The image that he used, of twelve centimetres.",
+        "es-MX": "La imagen que usó, de doce centímetros."
+      },
+      "params": {},
+      "file": "plates/doce-centimetros.svg",
+      "format": "svg"
+    },
+    {
+      "id": "mas-cerca",
+      "label": {
+        "en": "The cardboard nearer.",
+        "es-MX": "El cartón más cerca."
+      },
+      "params": {
+        "far": 180
+      },
+      "file": "plates/mas-cerca.svg",
+      "format": "svg"
+    },
+    {
+      "id": "otro-ocular",
+      "label": {
+        "en": "A weaker eyepiece.",
+        "es-MX": "Un ocular más débil."
+      },
+      "params": {
+        "eye": 40
+      },
+      "file": "plates/otro-ocular.svg",
+      "format": "svg"
+    }
+  ],
+  "accessibility": {
+    "summary": {
+      "en": "A telescope of 1.20 metres makes at its focus an image of the Sun eleven millimetres wide. If the eyepiece is drawn out a little, it throws that image, enlarged, on a sheet of cardboard 30 centimetres away, and several people can look at it without hurting their eyes. For the image of twelve centimetres that he had, a single lens of 26 millimetres would do; Venus is then a black circle of some four millimetres. In this reckoning the eyepiece comes out 2.5 millimetres; he says a fraction of one.",
+      "es-MX": "Un telescopio de 1.20 metros forma en su foco una imagen del Sol de once milímetros. Si el ocular se saca un poco, la pinta aumentada en un cartón a 30 centímetros, y varias personas pueden verla sin lastimarse los ojos. Para la imagen de doce centímetros que él tuvo bastaría una sola lente de 26 milímetros; Venus es entonces un círculo negro de unos cuatro. En esta cuenta el ocular sale 2.5 milímetros; él dice que una fracción de uno."
+    },
+    "dataTable": true,
+    "reducedMotion": "instant"
+  }
+}
